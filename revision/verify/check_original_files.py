@@ -14,7 +14,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-P = Path(__file__).resolve().parents[3]
+P = Path(__file__).resolve().parents[2]  # repository root
 D = P / "database"
 STEM = "Stanek and Ones - Personality Traits and Cognitive Abilities Relations Database 2023-05-16"
 XLSX = D / f"{STEM}.xlsx"

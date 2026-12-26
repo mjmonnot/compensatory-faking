@@ -18,4 +18,4 @@ This folder holds analysis and simulation code and aggregate outputs added for t
 
 Use Python 3.14 with NumPy, pandas, SciPy, statsmodels, and Matplotlib. The R cross-check uses R 4.6.2 with metafor and clubSandwich.
 
-The Stanek and Ones (2023) database must be obtained from https://doi.org/10.13020/7YS8-ET75 and placed locally. It is not redistributed here. Sample-level outputs are not included for the same reason.
+The Stanek and Ones (2023) database must be obtained from https://doi.org/10.13020/7YS8-ET75 and placed locally. It is not redistributed here. Place the workbook in `database/` at the top of the repository, as described in `database/README.md`. Scripts that read it write their sample-level files to `data/`, which is git-ignored. Sample-level outputs are not included for the same reason.

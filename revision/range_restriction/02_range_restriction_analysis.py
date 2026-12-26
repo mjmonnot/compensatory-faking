@@ -23,7 +23,7 @@ from scipy import stats
 from scipy.optimize import brentq
 
 HERE = Path(__file__).resolve().parent
-P = Path(__file__).resolve().parents[3]
+P = Path(__file__).resolve().parents[2]  # repository root
 sys.path.insert(0, str(HERE))
 from meta_functions import bare_bones, subgroup_contrast  # noqa: E402
 from prepare_from_original import prepare_from_original  # noqa: E402

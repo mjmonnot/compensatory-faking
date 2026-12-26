@@ -11,7 +11,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-P = Path(__file__).resolve().parents[3]
+P = Path(__file__).resolve().parents[2]  # repository root
 XLSX = (
     P
     / "database"

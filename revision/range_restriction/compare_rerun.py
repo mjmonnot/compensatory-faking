@@ -12,7 +12,7 @@ import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-P = Path(__file__).resolve().parents[3]
+P = Path(__file__).resolve().parents[2]  # repository root
 sys.path.insert(0, str(HERE))
 from prepare_from_original import PREP_STATS, prepare_from_original  # noqa: E402
 

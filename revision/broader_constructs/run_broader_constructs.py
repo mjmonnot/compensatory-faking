@@ -27,7 +27,7 @@ from scipy import stats
 from meta_functions import bare_bones, subgroup_contrast
 
 HERE = Path(__file__).resolve().parent
-PROJECT = Path(__file__).resolve().parents[3]
+PROJECT = Path(__file__).resolve().parents[2]  # repository root
 OUT = HERE
 DATA_OUT = PROJECT / "data" / "broader_constructs"
 DB_PATH = (

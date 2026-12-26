@@ -10,7 +10,7 @@ import pandas as pd
 from scipy import stats
 
 OUT = Path(__file__).resolve().parent
-P = Path(__file__).resolve().parents[3]
+P = Path(__file__).resolve().parents[2]  # repository root
 SAMPLE_FILE = P / "data" / "range_restriction" / "task3_conscientiousness_incumbent_corrected_samples.csv"
 sys.path.insert(0, str(OUT))
 from importlib.machinery import SourceFileLoader

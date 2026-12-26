@@ -16,7 +16,7 @@ from meta_functions import bare_bones, subgroup_contrast
 from prepare_from_original import prepare_from_original
 
 HERE = Path(__file__).resolve().parent
-PROJECT = Path(__file__).resolve().parents[3]
+PROJECT = Path(__file__).resolve().parents[2]  # repository root
 OUT = HERE
 OUT.mkdir(parents=True, exist_ok=True)
 

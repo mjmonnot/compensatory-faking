@@ -13,7 +13,7 @@ import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-PROJECT = Path(__file__).resolve().parents[3]
+PROJECT = Path(__file__).resolve().parents[2]  # repository root
 DATA_DIR = PROJECT / "data" / "broader_constructs"
 BASELINE = Path(r"revision_baseline/broader_constructs")
 REFERENCE = Path(r"data/analysis_effects.csv")
