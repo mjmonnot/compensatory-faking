@@ -1,0 +1,3 @@
+# Paths exempt from guardrails G3 to G6 (one repository-relative path per line).
+# The list is for files that were public before the guardrails were added.
+# Adding a path here is a decision for the author.

@@ -1,0 +1,18 @@
+#!/bin/sh
+# Runs the guardrails and the smoke test before every push.
+# Enable once per clone with:  git config core.hooksPath .githooks
+root=$(git rev-parse --show-toplevel) || exit 1
+py=$(git config --get guardrails.python)
+if [ -z "$py" ]; then
+  for c in python3 python py; do
+    if command -v "$c" >/dev/null 2>&1; then py=$c; break; fi
+  done
+fi
+if [ -z "$py" ]; then
+  echo "guardrails: no Python found. Set one with: git config guardrails.python <path to python>"
+  exit 1
+fi
+base="$1/main"
+git rev-parse --verify --quiet "$base^{commit}" >/dev/null 2>&1 || base="origin/main"
+cd "$root" || exit 1
+exec "$py" tools/guardrails.py --base "$base"
