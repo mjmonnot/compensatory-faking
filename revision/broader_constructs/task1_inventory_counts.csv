@@ -1,0 +1,466 @@
+ability,trait,k_applicant,k_incumbent,N_applicant,N_incumbent,eligible_k5
+Acquired Knowledge,Neuroticism,0,0,0.0,0.0,False
+Acquired Knowledge,Extraversion,0,0,0.0,0.0,False
+Acquired Knowledge,Openness,0,0,0.0,0.0,False
+Acquired Knowledge,Agreeableness,0,0,0.0,0.0,False
+Acquired Knowledge,Conscientiousness,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge,Neuroticism,1,0,275.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge,Extraversion,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge,Openness,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge,Agreeableness,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge,Conscientiousness,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Arts and Humanities,Neuroticism,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Arts and Humanities,Extraversion,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Arts and Humanities,Openness,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Arts and Humanities,Agreeableness,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Arts and Humanities,Conscientiousness,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Behavioral and Psychological----Behavioral Content Knowledge,Neuroticism,1,0,275.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Behavioral and Psychological----Behavioral Content Knowledge,Extraversion,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Behavioral and Psychological----Behavioral Content Knowledge,Openness,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Behavioral and Psychological----Behavioral Content Knowledge,Agreeableness,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Behavioral and Psychological----Behavioral Content Knowledge,Conscientiousness,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Foreign Language Proficiency,Neuroticism,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Foreign Language Proficiency,Extraversion,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Foreign Language Proficiency,Openness,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Foreign Language Proficiency,Agreeableness,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Foreign Language Proficiency,Conscientiousness,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Occupational,Neuroticism,4,0,11690.5,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Occupational,Extraversion,4,0,11692.5,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Occupational,Openness,4,0,11687.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Occupational,Agreeableness,4,0,4882.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Occupational,Conscientiousness,4,0,4886.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Occupational----Military & Police,Neuroticism,1,1,275.0,62.0,False
+Acquired Knowledge--Domain Specific Knowledge---Occupational----Military & Police,Extraversion,0,1,0.0,62.0,False
+Acquired Knowledge--Domain Specific Knowledge---Occupational----Military & Police,Openness,0,1,0.0,62.0,False
+Acquired Knowledge--Domain Specific Knowledge---Occupational----Military & Police,Agreeableness,0,1,0.0,62.0,False
+Acquired Knowledge--Domain Specific Knowledge---Occupational----Military & Police,Conscientiousness,0,1,0.0,62.0,False
+Acquired Knowledge--Domain Specific Knowledge---Realistic Knowledge,Neuroticism,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Realistic Knowledge,Extraversion,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Realistic Knowledge,Openness,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Realistic Knowledge,Agreeableness,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Realistic Knowledge,Conscientiousness,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----General Science Knowledge,Neuroticism,2,0,71946.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----General Science Knowledge,Extraversion,2,0,71946.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----General Science Knowledge,Openness,2,0,71946.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----General Science Knowledge,Agreeableness,2,0,71946.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----General Science Knowledge,Conscientiousness,2,0,71946.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----Life Sciences Knowledge,Neuroticism,0,1,0.0,62.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----Life Sciences Knowledge,Extraversion,0,1,0.0,62.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----Life Sciences Knowledge,Openness,0,1,0.0,62.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----Life Sciences Knowledge,Agreeableness,0,1,0.0,62.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----Life Sciences Knowledge,Conscientiousness,0,1,0.0,62.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----Mechanical Knowledge,Neuroticism,1,12,62.0,698.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----Mechanical Knowledge,Extraversion,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----Mechanical Knowledge,Openness,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----Mechanical Knowledge,Agreeableness,1,0,62.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----Mechanical Knowledge,Conscientiousness,1,0,62.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----Natural Sciences Knowledge,Neuroticism,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----Natural Sciences Knowledge,Extraversion,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----Natural Sciences Knowledge,Openness,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----Natural Sciences Knowledge,Agreeableness,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----Natural Sciences Knowledge,Conscientiousness,0,0,0.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----Physical Sciences Knowledge,Neuroticism,2,0,71946.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----Physical Sciences Knowledge,Extraversion,2,0,71946.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----Physical Sciences Knowledge,Openness,2,0,71946.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----Physical Sciences Knowledge,Agreeableness,2,0,71946.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----Physical Sciences Knowledge,Conscientiousness,2,0,71946.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----compound (Natural Sciences Knowledge and Physical Sciences Knowledge),Neuroticism,4,0,3307.5,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----compound (Natural Sciences Knowledge and Physical Sciences Knowledge),Extraversion,4,0,3305.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----compound (Natural Sciences Knowledge and Physical Sciences Knowledge),Openness,4,0,3307.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----compound (Natural Sciences Knowledge and Physical Sciences Knowledge),Agreeableness,4,0,924.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Sciences----compound (Natural Sciences Knowledge and Physical Sciences Knowledge),Conscientiousness,4,0,924.0,0.0,False
+Acquired Knowledge--Domain Specific Knowledge---Social Studies Knowledge,Neuroticism,1,1,275.0,62.0,False
+Acquired Knowledge--Domain Specific Knowledge---Social Studies Knowledge,Extraversion,0,1,0.0,62.0,False
+Acquired Knowledge--Domain Specific Knowledge---Social Studies Knowledge,Openness,0,1,0.0,62.0,False
+Acquired Knowledge--Domain Specific Knowledge---Social Studies Knowledge,Agreeableness,0,1,0.0,62.0,False
+Acquired Knowledge--Domain Specific Knowledge---Social Studies Knowledge,Conscientiousness,0,1,0.0,62.0,False
+Acquired Knowledge--Quantitative Ability,Neuroticism,0,0,0.0,0.0,False
+Acquired Knowledge--Quantitative Ability,Extraversion,0,0,0.0,0.0,False
+Acquired Knowledge--Quantitative Ability,Openness,0,0,0.0,0.0,False
+Acquired Knowledge--Quantitative Ability,Agreeableness,0,0,0.0,0.0,False
+Acquired Knowledge--Quantitative Ability,Conscientiousness,0,0,0.0,0.0,False
+Acquired Knowledge--Quantitative Ability---Mathematics Achievement,Neuroticism,1,0,363.0,0.0,False
+Acquired Knowledge--Quantitative Ability---Mathematics Achievement,Extraversion,1,0,363.0,0.0,False
+Acquired Knowledge--Quantitative Ability---Mathematics Achievement,Openness,1,0,363.0,0.0,False
+Acquired Knowledge--Quantitative Ability---Mathematics Achievement,Agreeableness,1,0,363.0,0.0,False
+Acquired Knowledge--Quantitative Ability---Mathematics Achievement,Conscientiousness,1,0,363.0,0.0,False
+Acquired Knowledge--Quantitative Ability---Mathematics Knowledge,Neuroticism,3,0,75281.0,0.0,False
+Acquired Knowledge--Quantitative Ability---Mathematics Knowledge,Extraversion,3,0,75286.0,0.0,False
+Acquired Knowledge--Quantitative Ability---Mathematics Knowledge,Openness,3,0,75278.0,0.0,False
+Acquired Knowledge--Quantitative Ability---Mathematics Knowledge,Agreeableness,3,0,75282.0,0.0,False
+Acquired Knowledge--Quantitative Ability---Mathematics Knowledge,Conscientiousness,3,0,75286.0,0.0,False
+Acquired Knowledge--Verbal Ability,Neuroticism,4,5,3658.0,307.5,False
+Acquired Knowledge--Verbal Ability,Extraversion,1,4,17.0,263.0,False
+Acquired Knowledge--Verbal Ability,Openness,1,3,17.0,163.0,False
+Acquired Knowledge--Verbal Ability,Agreeableness,1,4,17.0,756.0,False
+Acquired Knowledge--Verbal Ability,Conscientiousness,1,3,17.0,163.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge,Neuroticism,0,1,0.0,266.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge,Extraversion,0,1,0.0,266.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge,Openness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge,Agreeableness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge,Conscientiousness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge----General Verbal Information,Neuroticism,0,1,0.0,266.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge----General Verbal Information,Extraversion,0,1,0.0,266.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge----General Verbal Information,Openness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge----General Verbal Information,Agreeableness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge----General Verbal Information,Conscientiousness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge----Language Development,Neuroticism,3,0,1905.0,0.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge----Language Development,Extraversion,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge----Language Development,Openness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge----Language Development,Agreeableness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge----Language Development,Conscientiousness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge----Lexical Knowledge,Neuroticism,8,10,73329.0,2212.0,True
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge----Lexical Knowledge,Extraversion,5,6,72673.0,973.0,True
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge----Lexical Knowledge,Openness,4,3,72564.0,237.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge----Lexical Knowledge,Agreeableness,4,4,72564.0,357.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge----Lexical Knowledge,Conscientiousness,7,4,73045.0,478.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge----Listening Ability,Neuroticism,1,0,275.0,0.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge----Listening Ability,Extraversion,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge----Listening Ability,Openness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge----Listening Ability,Agreeableness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Comprehension Knowledge----Listening Ability,Conscientiousness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing,Neuroticism,1,0,53.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing,Extraversion,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing,Openness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing,Agreeableness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing,Conscientiousness,1,0,2472.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Native Language Usage,Neuroticism,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Native Language Usage,Extraversion,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Native Language Usage,Openness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Native Language Usage,Agreeableness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Native Language Usage,Conscientiousness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Reading Comprehension,Neuroticism,1,2,53.0,473.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Reading Comprehension,Extraversion,0,2,0.0,473.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Reading Comprehension,Openness,0,2,0.0,473.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Reading Comprehension,Agreeableness,0,3,0.0,522.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Reading Comprehension,Conscientiousness,1,2,1089.0,473.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Reading Decoding,Neuroticism,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Reading Decoding,Extraversion,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Reading Decoding,Openness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Reading Decoding,Agreeableness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Reading Decoding,Conscientiousness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Reading Speed,Neuroticism,0,1,0.0,108.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Reading Speed,Extraversion,0,1,0.0,49.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Reading Speed,Openness,0,1,0.0,49.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Reading Speed,Agreeableness,0,2,0.0,157.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Reading Speed,Conscientiousness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Spelling Ability,Neuroticism,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Spelling Ability,Extraversion,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Spelling Ability,Openness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Spelling Ability,Agreeableness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Spelling Ability,Conscientiousness,0,0,0.0,0.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Writing Ability,Neuroticism,1,1,53.0,62.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Writing Ability,Extraversion,0,1,0.0,62.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Writing Ability,Openness,0,1,0.0,62.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Writing Ability,Agreeableness,0,1,0.0,62.0,False
+Acquired Knowledge--Verbal Ability---Reading and Writing----Writing Ability,Conscientiousness,0,1,0.0,62.0,False
+Auditory Processing,Neuroticism,0,0,0.0,0.0,False
+Auditory Processing,Extraversion,0,0,0.0,0.0,False
+Auditory Processing,Openness,0,0,0.0,0.0,False
+Auditory Processing,Agreeableness,0,0,0.0,0.0,False
+Auditory Processing,Conscientiousness,0,0,0.0,0.0,False
+Fluid,Neuroticism,47,42,61182.5,40691.0,True
+Fluid,Extraversion,39,26,56627.5,36641.0,True
+Fluid,Openness,39,29,61288.5,29294.0,True
+Fluid,Agreeableness,28,26,28732.0,38268.0,True
+Fluid,Conscientiousness,32,37,28076.5,40233.0,True
+Fluid--General Sequential Reasoning,Neuroticism,6,11,11984.0,3514.0,True
+Fluid--General Sequential Reasoning,Extraversion,11,11,17299.0,1538.0,True
+Fluid--General Sequential Reasoning,Openness,4,5,11492.0,444.0,False
+Fluid--General Sequential Reasoning,Agreeableness,11,14,17556.0,3960.0,True
+Fluid--General Sequential Reasoning,Conscientiousness,11,14,17556.0,4256.0,True
+Fluid--Induction,Neuroticism,56,54,197722.5,32063.0,True
+Fluid--Induction,Extraversion,47,39,192477.0,29233.0,True
+Fluid--Induction,Openness,49,32,196107.0,21643.0,True
+Fluid--Induction,Agreeableness,35,27,161665.5,26796.5,True
+Fluid--Induction,Conscientiousness,40,27,158067.5,29150.5,True
+Fluid--Quantitative Reasoning,Neuroticism,22,24,136046.5,4915.0,True
+Fluid--Quantitative Reasoning,Extraversion,17,14,128201.0,5024.5,True
+Fluid--Quantitative Reasoning,Openness,17,9,130619.0,1314.0,True
+Fluid--Quantitative Reasoning,Agreeableness,14,15,133967.5,4978.5,True
+Fluid--Quantitative Reasoning,Conscientiousness,17,14,137967.5,4252.5,True
+Memory,Neuroticism,1,0,8272.0,0.0,False
+Memory,Extraversion,0,0,0.0,0.0,False
+Memory,Openness,0,0,0.0,0.0,False
+Memory,Agreeableness,1,0,8272.0,0.0,False
+Memory,Conscientiousness,1,0,8272.0,0.0,False
+Memory--Long Term Storage and Retrieval,Neuroticism,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval,Extraversion,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval,Openness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval,Agreeableness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval,Conscientiousness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency,Neuroticism,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency,Extraversion,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency,Openness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency,Agreeableness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency,Conscientiousness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Associative Memory,Neuroticism,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Associative Memory,Extraversion,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Associative Memory,Openness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Associative Memory,Agreeableness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Associative Memory,Conscientiousness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Episodic Memory,Neuroticism,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Episodic Memory,Extraversion,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Episodic Memory,Openness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Episodic Memory,Agreeableness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Episodic Memory,Conscientiousness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Free Recall Memory,Neuroticism,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Free Recall Memory,Extraversion,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Free Recall Memory,Openness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Free Recall Memory,Agreeableness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Free Recall Memory,Conscientiousness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Long Term Visual Memory,Neuroticism,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Long Term Visual Memory,Extraversion,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Long Term Visual Memory,Openness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Long Term Visual Memory,Agreeableness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Long Term Visual Memory,Conscientiousness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Meaningful Memory,Neuroticism,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Meaningful Memory,Extraversion,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Meaningful Memory,Openness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Meaningful Memory,Agreeableness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Learning Efficiency----Meaningful Memory,Conscientiousness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency,Neuroticism,0,2,0.0,306.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency,Extraversion,0,1,0.0,88.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency,Openness,0,1,0.0,88.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency,Agreeableness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency,Conscientiousness,0,1,0.0,88.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Associational Fluency,Neuroticism,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Associational Fluency,Extraversion,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Associational Fluency,Openness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Associational Fluency,Agreeableness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Associational Fluency,Conscientiousness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Expressional Fluency,Neuroticism,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Expressional Fluency,Extraversion,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Expressional Fluency,Openness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Expressional Fluency,Agreeableness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Expressional Fluency,Conscientiousness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Ideational Fluency,Neuroticism,0,2,0.0,10449.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Ideational Fluency,Extraversion,0,2,0.0,10449.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Ideational Fluency,Openness,0,1,0.0,2603.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Ideational Fluency,Agreeableness,0,2,0.0,10449.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Ideational Fluency,Conscientiousness,0,2,0.0,10449.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Naming Facility and Speed of Lexical Access,Neuroticism,0,2,0.0,46.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Naming Facility and Speed of Lexical Access,Extraversion,0,2,0.0,46.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Naming Facility and Speed of Lexical Access,Openness,0,2,0.0,46.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Naming Facility and Speed of Lexical Access,Agreeableness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Naming Facility and Speed of Lexical Access,Conscientiousness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Originality and Creativity,Neuroticism,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Originality and Creativity,Extraversion,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Originality and Creativity,Openness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Originality and Creativity,Agreeableness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Originality and Creativity,Conscientiousness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Sensitivity to Problems and Alternative Solutions,Neuroticism,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Sensitivity to Problems and Alternative Solutions,Extraversion,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Sensitivity to Problems and Alternative Solutions,Openness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Sensitivity to Problems and Alternative Solutions,Agreeableness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Sensitivity to Problems and Alternative Solutions,Conscientiousness,0,0,0.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Word Fluency,Neuroticism,1,3,11395.0,1143.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Word Fluency,Extraversion,1,1,11396.0,244.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Word Fluency,Openness,1,0,11396.0,0.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Word Fluency,Agreeableness,1,1,11396.0,100.0,False
+Memory--Long Term Storage and Retrieval---Retrieval Fluency----Word Fluency,Conscientiousness,1,0,11396.0,0.0,False
+Memory--Short Term Memory,Neuroticism,0,0,0.0,0.0,False
+Memory--Short Term Memory,Extraversion,0,0,0.0,0.0,False
+Memory--Short Term Memory,Openness,0,0,0.0,0.0,False
+Memory--Short Term Memory,Agreeableness,0,0,0.0,0.0,False
+Memory--Short Term Memory,Conscientiousness,0,0,0.0,0.0,False
+Memory--Short Term Memory---Attentional Executive Control,Neuroticism,1,0,3335.0,0.0,False
+Memory--Short Term Memory---Attentional Executive Control,Extraversion,1,0,3340.0,0.0,False
+Memory--Short Term Memory---Attentional Executive Control,Openness,1,0,3332.0,0.0,False
+Memory--Short Term Memory---Attentional Executive Control,Agreeableness,1,0,3336.0,0.0,False
+Memory--Short Term Memory---Attentional Executive Control,Conscientiousness,1,0,3340.0,0.0,False
+Memory--Short Term Memory---Memory Span,Neuroticism,1,1,8272.0,266.0,False
+Memory--Short Term Memory---Memory Span,Extraversion,0,1,0.0,266.0,False
+Memory--Short Term Memory---Memory Span,Openness,0,0,0.0,0.0,False
+Memory--Short Term Memory---Memory Span,Agreeableness,1,0,8272.0,0.0,False
+Memory--Short Term Memory---Memory Span,Conscientiousness,1,0,8272.0,0.0,False
+Memory--Short Term Memory---Working Memory Capacity,Neuroticism,0,0,0.0,0.0,False
+Memory--Short Term Memory---Working Memory Capacity,Extraversion,0,0,0.0,0.0,False
+Memory--Short Term Memory---Working Memory Capacity,Openness,0,0,0.0,0.0,False
+Memory--Short Term Memory---Working Memory Capacity,Agreeableness,0,0,0.0,0.0,False
+Memory--Short Term Memory---Working Memory Capacity,Conscientiousness,0,0,0.0,0.0,False
+Processing Speed,Neuroticism,0,2,0.0,300.0,False
+Processing Speed,Extraversion,0,1,0.0,185.5,False
+Processing Speed,Openness,0,0,0.0,0.0,False
+Processing Speed,Agreeableness,0,2,0.0,285.5,False
+Processing Speed,Conscientiousness,5,2,20846.0,291.5,False
+Processing Speed--Number Facility,Neuroticism,0,2,0.0,149.0,False
+Processing Speed--Number Facility,Extraversion,0,0,0.0,0.0,False
+Processing Speed--Number Facility,Openness,0,0,0.0,0.0,False
+Processing Speed--Number Facility,Agreeableness,0,2,0.0,149.0,False
+Processing Speed--Number Facility,Conscientiousness,6,3,29307.0,339.0,False
+Processing Speed--Perceptual Speed,Neuroticism,3,1,11703.0,266.0,False
+Processing Speed--Perceptual Speed,Extraversion,2,1,3436.0,266.0,False
+Processing Speed--Perceptual Speed,Openness,2,0,3428.0,0.0,False
+Processing Speed--Perceptual Speed,Agreeableness,3,0,11704.0,0.0,False
+Processing Speed--Perceptual Speed,Conscientiousness,3,0,11708.0,0.0,False
+Processing Speed--Perceptual Speed---Pattern Recognition,Neuroticism,0,0,0.0,0.0,False
+Processing Speed--Perceptual Speed---Pattern Recognition,Extraversion,0,0,0.0,0.0,False
+Processing Speed--Perceptual Speed---Pattern Recognition,Openness,0,0,0.0,0.0,False
+Processing Speed--Perceptual Speed---Pattern Recognition,Agreeableness,0,0,0.0,0.0,False
+Processing Speed--Perceptual Speed---Pattern Recognition,Conscientiousness,0,0,0.0,0.0,False
+Processing Speed--Perceptual Speed---Scanning,Neuroticism,7,1,76563.0,49.0,False
+Processing Speed--Perceptual Speed---Scanning,Extraversion,7,0,76567.0,0.0,False
+Processing Speed--Perceptual Speed---Scanning,Openness,7,0,76560.0,0.0,False
+Processing Speed--Perceptual Speed---Scanning,Agreeableness,7,2,76127.0,157.0,False
+Processing Speed--Perceptual Speed---Scanning,Conscientiousness,8,1,84592.0,49.0,False
+Psychomotor Ability,Neuroticism,0,0,0.0,0.0,False
+Psychomotor Ability,Extraversion,0,0,0.0,0.0,False
+Psychomotor Ability,Openness,0,0,0.0,0.0,False
+Psychomotor Ability,Agreeableness,0,0,0.0,0.0,False
+Psychomotor Ability,Conscientiousness,0,0,0.0,0.0,False
+Psychomotor Ability--Aiming,Neuroticism,0,0,0.0,0.0,False
+Psychomotor Ability--Aiming,Extraversion,0,0,0.0,0.0,False
+Psychomotor Ability--Aiming,Openness,0,0,0.0,0.0,False
+Psychomotor Ability--Aiming,Agreeableness,0,0,0.0,0.0,False
+Psychomotor Ability--Aiming,Conscientiousness,0,0,0.0,0.0,False
+Psychomotor Ability--Finger Dexterity,Neuroticism,0,1,0.0,173.0,False
+Psychomotor Ability--Finger Dexterity,Extraversion,0,1,0.0,173.0,False
+Psychomotor Ability--Finger Dexterity,Openness,0,1,0.0,173.0,False
+Psychomotor Ability--Finger Dexterity,Agreeableness,0,1,0.0,173.0,False
+Psychomotor Ability--Finger Dexterity,Conscientiousness,0,1,0.0,173.0,False
+Psychomotor Ability--Manual Dexterity,Neuroticism,0,0,0.0,0.0,False
+Psychomotor Ability--Manual Dexterity,Extraversion,0,0,0.0,0.0,False
+Psychomotor Ability--Manual Dexterity,Openness,0,0,0.0,0.0,False
+Psychomotor Ability--Manual Dexterity,Agreeableness,0,0,0.0,0.0,False
+Psychomotor Ability--Manual Dexterity,Conscientiousness,0,0,0.0,0.0,False
+Psychomotor Speed,Neuroticism,0,0,0.0,0.0,False
+Psychomotor Speed,Extraversion,0,0,0.0,0.0,False
+Psychomotor Speed,Openness,0,0,0.0,0.0,False
+Psychomotor Speed,Agreeableness,0,0,0.0,0.0,False
+Psychomotor Speed,Conscientiousness,0,0,0.0,0.0,False
+Psychomotor Speed--Writing Speed,Neuroticism,0,0,0.0,0.0,False
+Psychomotor Speed--Writing Speed,Extraversion,0,0,0.0,0.0,False
+Psychomotor Speed--Writing Speed,Openness,0,0,0.0,0.0,False
+Psychomotor Speed--Writing Speed,Agreeableness,0,0,0.0,0.0,False
+Psychomotor Speed--Writing Speed,Conscientiousness,0,0,0.0,0.0,False
+Reaction and Decision Speed,Neuroticism,0,0,0.0,0.0,False
+Reaction and Decision Speed,Extraversion,0,0,0.0,0.0,False
+Reaction and Decision Speed,Openness,0,0,0.0,0.0,False
+Reaction and Decision Speed,Agreeableness,0,0,0.0,0.0,False
+Reaction and Decision Speed,Conscientiousness,0,0,0.0,0.0,False
+Reaction and Decision Speed--Choice Reaction Time,Neuroticism,1,0,8272.0,0.0,False
+Reaction and Decision Speed--Choice Reaction Time,Extraversion,0,0,0.0,0.0,False
+Reaction and Decision Speed--Choice Reaction Time,Openness,0,0,0.0,0.0,False
+Reaction and Decision Speed--Choice Reaction Time,Agreeableness,1,0,8272.0,0.0,False
+Reaction and Decision Speed--Choice Reaction Time,Conscientiousness,1,0,8272.0,0.0,False
+Reaction and Decision Speed--Choice Reaction Time---Decision Time,Neuroticism,1,0,8272.0,0.0,False
+Reaction and Decision Speed--Choice Reaction Time---Decision Time,Extraversion,0,0,0.0,0.0,False
+Reaction and Decision Speed--Choice Reaction Time---Decision Time,Openness,0,0,0.0,0.0,False
+Reaction and Decision Speed--Choice Reaction Time---Decision Time,Agreeableness,1,0,8272.0,0.0,False
+Reaction and Decision Speed--Choice Reaction Time---Decision Time,Conscientiousness,1,0,8272.0,0.0,False
+Reaction and Decision Speed--Inspection Time,Neuroticism,0,0,0.0,0.0,False
+Reaction and Decision Speed--Inspection Time,Extraversion,0,0,0.0,0.0,False
+Reaction and Decision Speed--Inspection Time,Openness,0,0,0.0,0.0,False
+Reaction and Decision Speed--Inspection Time,Agreeableness,0,0,0.0,0.0,False
+Reaction and Decision Speed--Inspection Time,Conscientiousness,0,0,0.0,0.0,False
+Reaction and Decision Speed--Mental Comparison Speed,Neuroticism,0,0,0.0,0.0,False
+Reaction and Decision Speed--Mental Comparison Speed,Extraversion,0,0,0.0,0.0,False
+Reaction and Decision Speed--Mental Comparison Speed,Openness,0,0,0.0,0.0,False
+Reaction and Decision Speed--Mental Comparison Speed,Agreeableness,0,0,0.0,0.0,False
+Reaction and Decision Speed--Mental Comparison Speed,Conscientiousness,0,0,0.0,0.0,False
+Reaction and Decision Speed--Semantic Processing Speed,Neuroticism,0,0,0.0,0.0,False
+Reaction and Decision Speed--Semantic Processing Speed,Extraversion,0,0,0.0,0.0,False
+Reaction and Decision Speed--Semantic Processing Speed,Openness,0,0,0.0,0.0,False
+Reaction and Decision Speed--Semantic Processing Speed,Agreeableness,0,0,0.0,0.0,False
+Reaction and Decision Speed--Semantic Processing Speed,Conscientiousness,0,0,0.0,0.0,False
+Reaction and Decision Speed--Simple Reaction Time,Neuroticism,1,0,8272.0,0.0,False
+Reaction and Decision Speed--Simple Reaction Time,Extraversion,0,0,0.0,0.0,False
+Reaction and Decision Speed--Simple Reaction Time,Openness,0,0,0.0,0.0,False
+Reaction and Decision Speed--Simple Reaction Time,Agreeableness,1,0,8272.0,0.0,False
+Reaction and Decision Speed--Simple Reaction Time,Conscientiousness,1,0,8272.0,0.0,False
+Visual Processing,Neuroticism,4,0,3910.5,0.0,False
+Visual Processing,Extraversion,4,0,3908.0,0.0,False
+Visual Processing,Openness,4,0,3910.0,0.0,False
+Visual Processing,Agreeableness,4,0,1711.0,0.0,False
+Visual Processing,Conscientiousness,4,0,1711.0,0.0,False
+Visual Processing--Closure Speed,Neuroticism,1,1,7867.5,266.0,False
+Visual Processing--Closure Speed,Extraversion,0,1,0.0,266.0,False
+Visual Processing--Closure Speed,Openness,0,0,0.0,0.0,False
+Visual Processing--Closure Speed,Agreeableness,1,0,7867.5,0.0,False
+Visual Processing--Closure Speed,Conscientiousness,1,0,7867.5,0.0,False
+Visual Processing--Flexibility of Closure,Neuroticism,6,1,73057.0,799.0,False
+Visual Processing--Flexibility of Closure,Extraversion,6,1,73056.0,71.0,False
+Visual Processing--Flexibility of Closure,Openness,6,0,73057.0,0.0,False
+Visual Processing--Flexibility of Closure,Agreeableness,6,0,72700.0,0.0,False
+Visual Processing--Flexibility of Closure,Conscientiousness,6,0,72700.0,0.0,False
+Visual Processing--Perceptual Illusions,Neuroticism,0,0,0.0,0.0,False
+Visual Processing--Perceptual Illusions,Extraversion,0,0,0.0,0.0,False
+Visual Processing--Perceptual Illusions,Openness,0,0,0.0,0.0,False
+Visual Processing--Perceptual Illusions,Agreeableness,0,0,0.0,0.0,False
+Visual Processing--Perceptual Illusions,Conscientiousness,0,0,0.0,0.0,False
+Visual Processing--Spatial Scanning,Neuroticism,5,0,8997.5,0.0,False
+Visual Processing--Spatial Scanning,Extraversion,4,0,1129.0,0.0,False
+Visual Processing--Spatial Scanning,Openness,4,0,1130.0,0.0,False
+Visual Processing--Spatial Scanning,Agreeableness,5,0,8709.5,0.0,False
+Visual Processing--Spatial Scanning,Conscientiousness,5,0,8709.5,0.0,False
+Visual Processing--Visual Memory,Neuroticism,5,0,1373.5,0.0,False
+Visual Processing--Visual Memory,Extraversion,5,0,1372.5,0.0,False
+Visual Processing--Visual Memory,Openness,5,0,1373.5,0.0,False
+Visual Processing--Visual Memory,Agreeableness,5,0,948.5,0.0,False
+Visual Processing--Visual Memory,Conscientiousness,5,0,948.5,0.0,False
+Visual Processing--Visualization,Neuroticism,8,3,92434.5,566.0,False
+Visual Processing--Visualization,Extraversion,7,2,84567.0,337.0,False
+Visual Processing--Visualization,Openness,7,0,84568.0,0.0,False
+Visual Processing--Visualization,Agreeableness,8,1,92106.5,100.0,False
+Visual Processing--Visualization,Conscientiousness,8,0,92106.5,0.0,False
+compound-Acquired Knowledge & Auditory Processing,Neuroticism,0,0,0.0,0.0,False
+compound-Acquired Knowledge & Auditory Processing,Extraversion,0,0,0.0,0.0,False
+compound-Acquired Knowledge & Auditory Processing,Openness,0,0,0.0,0.0,False
+compound-Acquired Knowledge & Auditory Processing,Agreeableness,0,0,0.0,0.0,False
+compound-Acquired Knowledge & Auditory Processing,Conscientiousness,0,0,0.0,0.0,False
+compound-Acquired Knowledge & Memory,Neuroticism,0,0,0.0,0.0,False
+compound-Acquired Knowledge & Memory,Extraversion,0,0,0.0,0.0,False
+compound-Acquired Knowledge & Memory,Openness,0,0,0.0,0.0,False
+compound-Acquired Knowledge & Memory,Agreeableness,0,0,0.0,0.0,False
+compound-Acquired Knowledge & Memory,Conscientiousness,0,0,0.0,0.0,False
+compound-Acquired Knowledge & Processing Speed,Neuroticism,0,1,0.0,108.0,False
+compound-Acquired Knowledge & Processing Speed,Extraversion,0,0,0.0,0.0,False
+compound-Acquired Knowledge & Processing Speed,Openness,0,0,0.0,0.0,False
+compound-Acquired Knowledge & Processing Speed,Agreeableness,0,1,0.0,108.0,False
+compound-Acquired Knowledge & Processing Speed,Conscientiousness,0,0,0.0,0.0,False
+compound-Acquired Knowledge & Visual Processing,Neuroticism,3,0,75281.0,0.0,False
+compound-Acquired Knowledge & Visual Processing,Extraversion,3,1,75286.0,547.0,False
+compound-Acquired Knowledge & Visual Processing,Openness,3,0,75278.0,0.0,False
+compound-Acquired Knowledge & Visual Processing,Agreeableness,3,1,75282.0,547.0,False
+compound-Acquired Knowledge & Visual Processing,Conscientiousness,3,1,75286.0,107.0,False
+compound-Fluid & Memory,Neuroticism,3,0,8306.0,0.0,False
+compound-Fluid & Memory,Extraversion,3,0,8299.0,0.0,False
+compound-Fluid & Memory,Openness,3,0,8306.0,0.0,False
+compound-Fluid & Memory,Agreeableness,3,0,1557.0,0.0,False
+compound-Fluid & Memory,Conscientiousness,3,0,1557.0,0.0,False
+compound-Fluid & Processing Speed,Neuroticism,2,0,3444.0,0.0,False
+compound-Fluid & Processing Speed,Extraversion,2,0,3449.0,0.0,False
+compound-Fluid & Processing Speed,Openness,1,0,3332.0,0.0,False
+compound-Fluid & Processing Speed,Agreeableness,1,0,3336.0,0.0,False
+compound-Fluid & Processing Speed,Conscientiousness,4,0,20523.0,0.0,False
+compound-Fluid & Visual Processing,Neuroticism,2,6,476.0,2265.0,False
+compound-Fluid & Visual Processing,Extraversion,1,9,159.0,2980.0,False
+compound-Fluid & Visual Processing,Openness,1,7,159.0,2188.0,False
+compound-Fluid & Visual Processing,Agreeableness,1,9,159.0,2980.0,False
+compound-Fluid & Visual Processing,Conscientiousness,2,6,476.0,2025.0,False
+compound-Memory & Processing Speed,Neuroticism,0,0,0.0,0.0,False
+compound-Memory & Processing Speed,Extraversion,0,0,0.0,0.0,False
+compound-Memory & Processing Speed,Openness,0,0,0.0,0.0,False
+compound-Memory & Processing Speed,Agreeableness,0,0,0.0,0.0,False
+compound-Memory & Processing Speed,Conscientiousness,0,0,0.0,0.0,False
+compound-Memory & Visual Processing,Neuroticism,0,0,0.0,0.0,False
+compound-Memory & Visual Processing,Extraversion,0,0,0.0,0.0,False
+compound-Memory & Visual Processing,Openness,0,0,0.0,0.0,False
+compound-Memory & Visual Processing,Agreeableness,0,0,0.0,0.0,False
+compound-Memory & Visual Processing,Conscientiousness,0,0,0.0,0.0,False
+compound-Processing Speed & Reaction and Decision Speed,Neuroticism,0,0,0.0,0.0,False
+compound-Processing Speed & Reaction and Decision Speed,Extraversion,0,0,0.0,0.0,False
+compound-Processing Speed & Reaction and Decision Speed,Openness,0,0,0.0,0.0,False
+compound-Processing Speed & Reaction and Decision Speed,Agreeableness,0,0,0.0,0.0,False
+compound-Processing Speed & Reaction and Decision Speed,Conscientiousness,0,0,0.0,0.0,False
+compound-Processing Speed & Visual Processing,Neuroticism,0,0,0.0,0.0,False
+compound-Processing Speed & Visual Processing,Extraversion,0,0,0.0,0.0,False
+compound-Processing Speed & Visual Processing,Openness,0,0,0.0,0.0,False
+compound-Processing Speed & Visual Processing,Agreeableness,0,0,0.0,0.0,False
+compound-Processing Speed & Visual Processing,Conscientiousness,0,0,0.0,0.0,False
+g,Neuroticism,21,83,22775.0,20633.5,True
+g,Extraversion,15,66,13137.0,16821.5,True
+g,Openness,13,49,13756.5,10634.5,True
+g,Agreeableness,11,64,18848.0,17237.5,True
+g,Conscientiousness,20,71,20757.0,18241.5,True

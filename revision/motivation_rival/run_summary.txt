@@ -1,0 +1,19 @@
+CONFIRMATION
+C applicants mean_r=-0.0742020853 rounded3=-0.074 k=20 N=20757 CI=[-0.144250,-0.004154]
+C incumbents mean_r=0.0324101961 rounded3=0.032 k=71 N=18242 CI=[0.005301,0.059519]
+C applicant-incumbent diff=-0.1066122814 CI=[-0.181723,-0.031502] z=-2.781992 p=0.00540264
+US C app=0.0070811298 inc=0.0130312580 diff=-0.0059501282
+nonUS C app=-0.2717941917 inc=0.0542462399 diff=-0.3260404316
+
+SIMULATION
+generous_corner: closed r_low=0.123329 sim=0.121215 err=0.002113; closed contrast=-0.093329 sim=-0.093153 err=0.000176; closed r_high=0.030000 sim=0.028063
+extreme_corner: closed r_low=0.315694 sim=0.316029 err=0.000335; closed contrast=-0.265694 sim=-0.265827 err=0.000133; closed r_high=0.050000 sim=0.050202
+small_effect: closed r_low=0.044721 sim=0.045440 err=0.000719; closed contrast=-0.044721 sim=-0.044459 err=0.000262; closed r_high=0.000000 sim=0.000981
+generous_rMG_0.10: closed r_low=0.122396 sim=0.123264 err=0.000868; closed contrast=-0.092396 sim=-0.092005 err=0.000391; closed r_high=0.030000 sim=0.031259
+
+MAX CONTRAST r_MG=0
+rho0=0.0 r_MC=0.5 s=0.3 contrast=-0.273861 r_low=0.273861
+n cells reaching overall -.106: 37
+n cells reaching nonUS -.326: 0
+n cells within .010 of overall -.106: 8
+n cells within .010 of nonUS -.326: 0

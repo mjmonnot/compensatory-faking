@@ -1,0 +1,9 @@
+file,new_path,baseline_path,same_shape,same_columns,n_rows_new,n_cols_new,n_rows_base,n_cols_base,max_abs_numeric_diff,n_numeric_cells_diff_gt_1e-9,n_nonnumeric_diff,identical,within_1e-9,notes
+prepared_dataset_vs_reference,prepare_from_original(),data/analysis_effects.csv,True,True,2158,12,2158,12,0.0,0,0,True,True,"effect_rows=3618; keys_only_built=0; keys_only_ref=0; max_r=0.0; max_N=0.0; mismatches={'stakes': 0, 'sample_type': 0, 'country': 0, 'first_author': 0}"
+reproduction_bare_bones.csv,revision/range_restriction/reproduction_bare_bones.csv,revision_baseline/range_restriction/reproduction_bare_bones.csv,True,True,30,9,30,9,0.0,0,0,True,True,
+task1_closed_form.csv,revision/range_restriction/task1_closed_form.csv,revision_baseline/range_restriction/task1_closed_form.csv,True,True,378,8,378,8,0.0,0,0,True,True,
+task1_monte_carlo_checks.csv,revision/range_restriction/task1_monte_carlo_checks.csv,revision_baseline/range_restriction/task1_monte_carlo_checks.csv,True,True,12,15,12,15,0.0,0,0,True,True,
+task1_mc_recheck_difference_sr05.csv,revision/range_restriction/task1_mc_recheck_difference_sr05.csv,revision_baseline/range_restriction/task1_mc_recheck_difference_sr05.csv,True,True,3,11,3,11,0.0,0,0,True,True,
+task2_inversion_contrasts.csv,revision/range_restriction/task2_inversion_contrasts.csv,revision_baseline/range_restriction/task2_inversion_contrasts.csv,True,True,189,19,189,19,0.0,0,0,True,True,
+task3_caseII_meta.csv,revision/range_restriction/task3_caseII_meta.csv,revision_baseline/range_restriction/task3_caseII_meta.csv,True,True,35,22,35,22,0.0,0,0,True,True,
+task3_conscientiousness_incumbent_corrected_samples.csv,data/range_restriction/task3_conscientiousness_incumbent_corrected_samples.csv,revision_baseline/range_restriction/task3_conscientiousness_incumbent_corrected_samples.csv,True,True,710,10,710,10,0.0,0,0,True,True,

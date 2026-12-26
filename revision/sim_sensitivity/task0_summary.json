@@ -1,0 +1,35 @@
+{
+  "all_within_tolerance": false,
+  "tolerances": {
+    "pct_hires_changed_pp": 0.5,
+    "perf_loss_pct_points": 1.5,
+    "AI_ratio": 0.03
+  },
+  "seeds": {
+    "US_SR0.1": 10001,
+    "US_SR0.3": 10002,
+    "Pooled_SR0.1": 10003,
+    "Pooled_SR0.3": 10004,
+    "Non-US_SR0.1": 10005,
+    "Non-US_SR0.3": 10006
+  },
+  "contexts": {
+    "US": {
+      "rho0": 0.013,
+      "target_r": 0.007
+    },
+    "Pooled": {
+      "rho0": 0.032,
+      "target_r": -0.074
+    },
+    "Non-US": {
+      "rho0": 0.054,
+      "target_r": -0.272
+    }
+  },
+  "n_pool": 200000,
+  "p_fake": 0.4,
+  "sigma": 0.5,
+  "V_G": 0.31,
+  "V_C": 0.19
+}

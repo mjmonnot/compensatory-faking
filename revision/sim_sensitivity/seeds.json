@@ -1,0 +1,118 @@
+{
+  "task0_primary_independent": {
+    "US_SR0.10": 10001,
+    "US_SR0.30": 10002,
+    "Pooled_SR0.10": 10003,
+    "Pooled_SR0.30": 10004,
+    "NonUS_SR0.10": 10005,
+    "NonUS_SR0.30": 10006
+  },
+  "task0_rng_replay": 2026,
+  "task0_spread_seed_rule": "11000 + condition_index*100 + pool_index, condition_index 0..5, pool_index 0..19",
+  "task1_pool_seeds": {
+    "US": [
+      21001,
+      21002,
+      21003,
+      21004,
+      21005
+    ],
+    "Pooled": [
+      22001,
+      22002,
+      22003,
+      22004,
+      22005
+    ],
+    "Non-US": [
+      23001,
+      23002,
+      23003,
+      23004,
+      23005
+    ]
+  },
+  "task1_note": "For each context, 5 pools are drawn. The same pool is scored under every V_G x V_C x SR cell so that invariance of selection outcomes to validity can be confirmed. y is redrawn for each validity pair from the pool rng after the faking draws.",
+  "task2_corr_seeds": {
+    "US": [
+      31001,
+      31002,
+      31003,
+      31004,
+      31005,
+      31006,
+      31007,
+      31008
+    ],
+    "Pooled": [
+      32001,
+      32002,
+      32003,
+      32004,
+      32005,
+      32006,
+      32007,
+      32008
+    ],
+    "Non-US": [
+      33001,
+      33002,
+      33003,
+      33004,
+      33005,
+      33006,
+      33007,
+      33008
+    ]
+  },
+  "task2_outcome_seeds": {
+    "US": [
+      34001,
+      34002,
+      34003,
+      34004,
+      34005
+    ],
+    "Pooled": [
+      35001,
+      35002,
+      35003,
+      35004,
+      35005
+    ],
+    "Non-US": [
+      36001,
+      36002,
+      36003,
+      36004,
+      36005
+    ]
+  },
+  "task3_seed_rule": "40000 + cell_id*10 + pool_index; cell_id iterates p_fake, then mu_f, then b",
+  "task3_cell_id_order": {
+    "p_fake": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6
+    ],
+    "mu_f": [
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "b": [
+      0.0,
+      0.1,
+      0.2,
+      0.4
+    ]
+  },
+  "n_pool": 200000,
+  "python_rng": "numpy.random.default_rng(seed)"
+}

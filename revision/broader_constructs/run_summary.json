@@ -1,0 +1,25 @@
+{
+  "repro_ok": true,
+  "c_app_r": -0.07420208525584158,
+  "c_app_k": 20,
+  "c_app_N": 20757.0,
+  "c_inc_r": 0.03241019613774452,
+  "c_inc_k": 71,
+  "c_inc_N": 18241.5,
+  "n_eligible_abilities": 6,
+  "eligible_abilities": [
+    "Acquired Knowledge--Verbal Ability---Comprehension Knowledge----Lexical Knowledge",
+    "Fluid",
+    "Fluid--General Sequential Reasoning",
+    "Fluid--Induction",
+    "Fluid--Quantitative Reasoning",
+    "g"
+  ],
+  "n_nong_cells": 21,
+  "caveats": [
+    "15 sample x trait x ability groups contained more than one Sample Type; modal Sample Type was used, matching 01_prepare_data.py.",
+    "Task 4: 2 independent g-C applicant/incumbent samples used more than one cognitive measure string and 7 used more than one personality measure string. Family assignment used the modal measure string within the sample.",
+    "Task 4 within-family contrast for cognitive / overall / Wonderlic Personnel Test used k_app=3, k_inc=41, below the k>=5 rule used elsewhere.",
+    "Task 4 within-family contrast for personality / overall / NEO (including IPIP-NEO) used k_app=3, k_inc=23, below the k>=5 rule used elsewhere."
+  ]
+}

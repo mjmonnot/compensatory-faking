@@ -1,0 +1,12 @@
+{
+  "n_cells_checked": 270,
+  "n_mismatches": 0,
+  "notes": [
+    "Table 5 targeted distances: 12_study2_expanded_model.py / 16_study2_sixtarget_refit.py linear targeted fit, howard HH source, seed 2026. Table 5 desirability-proportional: 12_study2_expanded_model.py variant D, same seed and HH source.",
+    "Table 6: 16_study2_sixtarget_refit.py linear form, field_ns0, seed 2026; HEXACO columns from study2_sixtarget_refit.csv; overt H gap from study2_sixtarget_refit_hh_overt.csv.",
+    "Table S9 Study 1: 09_selection_simulation.py / table7_selection_consequences.csv (sigma=.50). Table S9 Study 2: 16_study2_sixtarget_refit.py prevalence sweep plus the 40% linear primary rows.",
+    "Table S10: 16_study2_sixtarget_refit.py six-target refit of linear / censored / free_skill, field_ns0, seed 2026; overt H gaps from the hh_overt run.",
+    "Table S11: 16_study2_sixtarget_refit.py section 6c, six-target linear fit, all three anchor sets, howard HH source, seed 2026."
+  ],
+  "mismatches": []
+}

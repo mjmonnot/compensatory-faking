@@ -1,0 +1,7 @@
+context,selection_ratio,pct_hires_changed,perf_honest,perf_faked,perf_loss_pct,AI_ratio_honest,AI_ratio_faked,mu_f,g_slope_b,achieved_r_gC,achieved_d_shift,exact_match_published,pub_pct_hires_changed,pub_perf_loss_pct,pub_AI_ratio_honest,pub_AI_ratio_faked
+US,0.1,35.8,0.606,0.544,10.3,0.396,0.39,1.252,0.011,-0.0,0.45,True,35.8,10.3,0.396,0.39
+US,0.3,22.5,0.38,0.348,8.4,0.529,0.515,1.252,0.011,0.002,0.45,True,22.5,8.4,0.529,0.515
+Pooled,0.1,32.3,0.599,0.545,8.9,0.394,0.443,1.261,0.307,-0.083,0.461,True,32.3,8.9,0.394,0.443
+Pooled,0.3,22.5,0.385,0.344,10.8,0.53,0.556,1.261,0.307,-0.085,0.462,True,22.5,10.8,0.53,0.556
+Non-US,0.1,30.8,0.579,0.492,15.0,0.371,0.515,1.374,1.093,-0.283,0.485,True,30.8,15.0,0.371,0.515
+Non-US,0.3,26.0,0.369,0.3,18.7,0.538,0.663,1.374,1.093,-0.28,0.484,True,26.0,18.7,0.538,0.663
